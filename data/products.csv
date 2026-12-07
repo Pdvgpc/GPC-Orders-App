@@ -4,7 +4,7 @@ id,name,description,price,four_week_availability,supplier
 3,Alocasia Batik Variegata,TC/Single,0.5,0,JH
 4,Alocasia Frydek Variegated,TC/Single,0.55,0,JH
 5,Alocasia Gageana Aurea,TC/Single,0.45,0,JH
-6,Alocasia Lutea,TC/Single,0.45,0,JH
+6,Alocasia Lutea,TC/Single,0.30,0,JH
 7,Alocasia Macrorrhizos Camouflage,TC/Single,0.8,0,JH
 8,Alocasia Silver Dragon,TC/Single,0.28,0,JH
 9,Alocasia Splash Variegated,TC/Single,1.5,0,JH/GL
@@ -22,10 +22,10 @@ id,name,description,price,four_week_availability,supplier
 21,Monstera Adansonii,TC/Single,0.23,0,JH
 22,Monstera Aure Variegata,TC/Single,6.5,0,JH
 23,Monstera Aurea Marmorata,TC/Single,7.5,0,JH/GL
-24,Monstera Green Snow,TC/Single,2.5,0,JH/GL
+24,Monstera Green Snow,TC/Single,1.80,0,JH/GL
 25,Monstera Mint,TC/Single,2.0,0,JH/GL
 26,Monstera Mint,TC/Single,8.0,0,JH
-27,Monstera Super Golden,TC/Single,3.0,0,JH/GL
+27,Monstera Super Golden,TC/Single,0.90,0,JH/GL
 28,Monstera Thai Consellation,TC/Single,0.55,0,JH
 29,Philodendron Birkin,TC/Single,0.2,0,JH
 30,Philodendron Black Cardinal,TC/Single,0.21,0,JH
@@ -38,14 +38,14 @@ id,name,description,price,four_week_availability,supplier
 37,Philodendron Hastatum,TC/Single,0.25,0,JH
 38,Philodendron Joepii,TC/Single,0.35,0,JH
 39,Philodendron Jose Bueno,TC/Single,0.65,0,JH
-40,Philodendron Orange Marmalade,TC/Single,0.8,0,JH
+40,Philodendron Orange Marmalade,TC/Single,0.75,0,JH
 41,Philodendron Pink Marble,TC/Single,0.35,0,JH
 42,Philodendron Pink Princess,TC/Single,0.2,0,JH
 43,Philodendron Pluto Choco Empress,TC/Single,0.3,0,JH
 44,Philodendron Red Heart,TC/Single,0.35,0,JH
 45,Philodendron Snow Drift,TC/Single,0.7,0,JH
 46,Philodendron Squamiferum,TC/Single,0.4,0,JH
-47,Philodendron Verrucosum,TC/Single,0.35,0,JH
+47,Philodendron Verrucosum,TC/Single,0.24,0,JH
 48,Spathiphyllum Sensation Variegated,TC/Single,0.45,0,JH
 49,Syngonium Bronze Maria,TC/Single,0.14,0,JH
 50,Syngonium Milk Confetti,TC/Single,0.14,0,JH
@@ -93,7 +93,7 @@ id,name,description,price,four_week_availability,supplier
 92,Calathea Beautystar,TC/Single,0.27,0,XZ/JH
 93,Calathea Makoyana,TC/Single,0.28,0,KT/JH
 94,Philodendron Narrow,TC/Single,0.2,0,JH
-95,Monstera Bulbasaur,TC/Single,2.5,0,JH/GL
+95,Monstera Bulbasaur,TC/Single,1.20,0,JH/GL
 96,Anthurium Magnificum,TC/Single,0.6,0,JH
 97,Anthurium Warocqueanum,TC/Single,0.8,0,JH
 98,Monstera Bulbasaur,TC/Single,2.5,0,JH
